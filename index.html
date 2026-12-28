@@ -5,349 +5,126 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gangarapu Lakshmi Kala | Portfolio</title>
-
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080f1e;color:#eaf2ff;line-height:1.7}
+header{position:sticky;top:0;z-index:10;background:#0c172b;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #20334f}
+.logo{color:#38bdf8;font-size:23px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:#38bdf8}
+section{padding:70px 10%}
+.hero{min-height:520px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 85% 30%,#12345a,transparent 45%)}
+.tag{color:#38bdf8;font-weight:bold;letter-spacing:2px}
+.hero h1{font-size:clamp(35px,6vw,58px);margin:15px 0;line-height:1.2}
+.hero h1 span{color:#38bdf8}
+.hero h2{color:#a5b9d3;font-size:21px}
+.hero p{max-width:650px;color:#b7c6d9;margin:20px 0 30px}
+.btn{display:inline-block;background:linear-gradient(90deg,#0284c7,#2563eb);color:white;padding:12px 24px;border-radius:8px;text-decoration:none;margin:5px}
+.outline{background:transparent;border:1px solid #38bdf8}
+.section-title{color:#38bdf8;font-size:30px;margin-bottom:25px}
+.card{background:linear-gradient(145deg,#14243c,#101b30);padding:25px;border:1px solid #263d5c;border-radius:14px;margin-bottom:20px}
+.card h3{color:#7dd3fc;margin-bottom:10px}
+.card p{color:#bdcce0}
+.skills{display:flex;flex-wrap:wrap;gap:15px}
+.skill{background:#122b49;color:#7dd3fc;border:1px solid #24517b;padding:10px 22px;border-radius:30px}
+.project-link{display:inline-block;margin-top:12px;color:#38bdf8;text-decoration:none}
+footer{text-align:center;padding:25px;color:#91a5bf;background:#101b30}
+@media(max-width:750px){
+header{flex-direction:column;gap:12px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+section{padding:55px 7%}
 }
-
-body {
-    font-family: Arial, sans-serif;
-    background: #080f1e;
-    color: #eaf2ff;
-    line-height: 1.7;
-}
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(12, 23, 43, 0.96);
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #20334f;
-}
-
-.logo {
-    color: #38bdf8;
-    font-size: 23px;
-    font-weight: bold;
-}
-
-nav a {
-    color: #dce8f7;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #38bdf8;
-}
-
-section {
-    padding: 85px 10%;
-}
-
-.hero {
-    min-height: 570px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background:
-    radial-gradient(ellipse at 85% 30%, #12345a 0%, transparent 45%);
-}
-
-.tag {
-    color: #38bdf8;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.hero h1 {
-    font-size: clamp(36px, 6vw, 58px);
-    margin: 15px 0;
-    line-height: 1.2;
-}
-
-.hero h1 span {
-    color: #38bdf8;
-}
-
-.hero h2 {
-    color: #a5b9d3;
-    font-size: 22px;
-}
-
-.hero p {
-    max-width: 650px;
-    color: #b7c6d9;
-    margin: 20px 0 30px;
-}
-
-.btn {
-    display: inline-block;
-    background: linear-gradient(90deg, #0284c7, #2563eb);
-    color: white;
-    padding: 12px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    margin-right: 12px;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 20px #0284c755;
-}
-
-.outline {
-    background: transparent;
-    border: 1px solid #38bdf8;
-}
-
-.section-title {
-    color: #38bdf8;
-    font-size: 32px;
-    margin-bottom: 30px;
-}
-
-.card {
-    background: linear-gradient(145deg, #14243c, #101b30);
-    padding: 28px;
-    border: 1px solid #263d5c;
-    border-radius: 14px;
-    margin-bottom: 22px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
-}
-
-.card h3 {
-    color: #7dd3fc;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #bdcce0;
-}
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.skill {
-    background: #122b49;
-    color: #7dd3fc;
-    border: 1px solid #24517b;
-    padding: 11px 22px;
-    border-radius: 30px;
-}
-
-.project-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-.project-link:hover {
-    text-decoration: underline;
-}
-
-.contact {
-    text-align: center;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #91a5bf;
-    background: #101b30;
-    border-top: 1px solid #263d5c;
-}
-
-@media(max-width: 750px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        margin: 0;
-    }
-
-    section {
-        padding: 60px 7%;
-    }
-
-    .hero {
-        min-height: 500px;
-    }
-}
-
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="logo">Lakshmi Kala.</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="logo">Lakshmi Kala.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <section class="hero" id="home">
-    <div class="tag">WELCOME TO MY PORTFOLIO</div>
-
-    <h1>Hello, I'm<br>
-    <span>Gangarapu Lakshmi Kala</span></h1>
-
-    <h2>B.Tech CSE Student | Aspiring Developer</h2>
-
-    <p>
-        I am a Computer Science Engineering student passionate
-        about Python, programming, Machine Learning and technology.
-        I enjoy learning new skills and building projects that
-        improve my technical knowledge.
-    </p>
-
-    <div>
-        <a class="btn" href="#projects">Explore My Projects</a>
-        <a class="btn outline"
-        href="https://github.com/gangarapulakshmikala-png"
-        target="_blank">My GitHub</a>
-    </div>
+<div class="tag">WELCOME TO MY PORTFOLIO</div>
+<h1>Hello, I'm<br><span>Gangarapu Lakshmi Kala</span></h1>
+<h2>B.Tech CSE Student | Aspiring Developer</h2>
+<p>I am a Computer Science Engineering student interested in programming, Python and technology. I enjoy learning new skills and developing projects to improve my technical knowledge.</p>
+<a class="btn" href="#projects">Explore My Projects</a>
+<a class="btn outline" href="https://github.com/gangarapulakshmikala-png" target="_blank">My GitHub</a>
 </section>
 
 <section id="about">
-    <h2 class="section-title">About Me</h2>
-    <div class="card">
-        <h3>Who Am I?</h3>
-        <p>
-            I am currently pursuing my B.Tech in Computer Science
-            and Engineering. I have an interest in software
-            development, programming and data science.
-            I have worked on Python-based projects and continue
-            to improve my <section id="skills">     <h2 class="section-title"><div class="skills">     <span class="skill">Python</span>     <span class="skill">Java</span>     <span class="skill">C Programming</span> </div></h2>     <div class="skills">         <span class="skill">Python</span>         <span class="skill">Java</span>         <span class="skill">C Programming</span>         <span class="skill">Machine Learning</span>             <span class="skill">GitHub</span>         <span class="skill">Google Colab</span>     </div> </section> through practical
-            learning and development.
-        </p>
-    </div>
+<h2 class="section-title">About Me</h2>
+<div class="card">
+<h3>Who Am I?</h3>
+<p>I am currently pursuing my B.Tech in Computer Science and Engineering. I have an interest in software development and programming. I have worked on Python-based projects and continue to improve my technical skills through practical learning and development.</p>
+</div>
 </section>
 
 <section id="skills">
-    <h2 class="section-title"><section id="skills">     <h2 class="section-title"><div class="skills">     <span class="skill">Python</span>     <span class="skill">Java</span>     <span class="skill">C Programming</span> </div></h2>     <div class="skills">         <span class="skill">Python</span>         <span class="skill">Java</span>         <span class="skill">C Programming</span>         <span class="skill">Machine Learning</span>                 <span class="skill">GitHub</span>         <span class="skill">Google Colab</span>     </div> </section></h2>
-    <div class="skills">
-        <span class="skill">Python</span>
-        <span class="skill">Java</span>
-        <span class="skill">C Programming</span>
-        <span class="skill">Machine Learning</span>
-        <span class="skill">GitHub</span>
-        <span class="skill">Google Colab</span>
-    </div>
+<h2 class="section-title">Technical Skills</h2>
+<div class="skills">
+<span class="skill">Python</span>
+<span class="skill">Java</span>
+<span class="skill">C Programming</span>
+</div>
 </section>
 
 <section id="projects">
-    <h2 class="section-title">My Projects</h2>
-
-    <div class="card">
-        <h3>01. Iris Flower Classification</h3>
-        <p>
-            A Machine Learning project using Python and
-            Random Forest to classify Iris flowers into
-            different species.
-        </p>
-        <a class="project-link"
-        href="https://github.com/gangarapulakshmikala-png/CodeAlpha_IrisFlowerClassification"
-        target="_blank">View Project on GitHub →</a>
-    </div>
-
-    <div class="card">
-        <h3>02. Unemployment Analysis with Python</h3>
-        <p>
-            A data analysis project that studies unemployment
-            trends using Python, Pandas, NumPy and data
-            visualization libraries.
-        </p>
-        <a class="project-link"
-        href="https://github.com/gangarapulakshmikala-png/CodeAlpha_UnemploymentAnalysis"
-        target="_blank">View Project on GitHub →</a>
-    </div>
-
-    <div class="card">
-        <h3>03. Contact Book</h3>
-        <p>
-            A Python project concept for storing, searching
-            and managing contact information.
-        </p>
-    </div>
+<h2 class="section-title">My Projects</h2>
+<div class="card">
+<h3>01. Iris Flower Classification</h3>
+<p>A Machine Learning project using Python and Random Forest to classify Iris flowers into different species.</p>
+<a class="project-link" href="https://github.com/gangarapulakshmikala-png/CodeAlpha_IrisFlowerClassification" target="_blank">View Project on GitHub →</a>
+</div>
+<div class="card">
+<h3>02. Unemployment Analysis with Python</h3>
+<p>A project that explores unemployment trends using Python and data analysis techniques.</p>
+<a class="project-link" href="https://github.com/gangarapulakshmikala-png/CodeAlpha_UnemploymentAnalysis" target="_blank">View Project on GitHub →</a>
+</div>
+<div class="card">
+<h3>03. Contact Book</h3>
+<p>A Python project for storing, searching and managing contact information.</p>
+</div>
 </section>
 
 <section id="education">
-    <h2 class="section-title">Education</h2>
-    <div class="card">
-        <h3>Bachelor of Technology</h3>
-        <p>Computer Science and Engineering</p>
-        <p>Currently pursuing 3rd Year</p>
-    </div>
+<h2 class="section-title">Education</h2>
+<div class="card">
+<h3>Bachelor of Technology</h3>
+<p>Computer Science and Engineering</p>
+<p>Currently pursuing 3rd Year</p>
+</div>
 </section>
 
 <section id="certificates">
-    <h2 class="section-title">Certificates & Learning</h2>
-    <div class="card">
-        <h3>Continuous Learning</h3>
-        <p>
-            I am continuously learning programming,
-            data science and new technologies through
-            courses, certifications and practical projects.
-        </p>
-        <p>Add your verified certificate links here.</p>
-    </div>
+<h2 class="section-title">Certificates & Learning</h2>
+<div class="card">
+<h3>Continuous Learning</h3>
+<p>I am continuously improving my programming knowledge through courses, certifications and practical projects.</p>
+</div>
 </section>
 
-<section class="contact" id="contact">
-    <h2 class="section-title">Let's Connect</h2>
-    <div class="card">
-        <h3>Thank You for Visiting!</h3>
-        <p>
-            Interested in my work? Visit my GitHub profile
-            to explore my projects and learning journey.
-        </p>
-        <br>
-        <a class="btn"
-        href="https://github.com/gangarapulakshmikala-png"
-        target="_blank">Connect on GitHub</a>
-    </div>
+<section id="contact">
+<h2 class="section-title">Let's Connect</h2>
+<div class="card">
+<h3>Thank You for Visiting!</h3>
+<p>Visit my GitHub profile to explore my projects and learning journey.</p>
+<a class="btn" href="https://github.com/gangarapulakshmikala-png" target="_blank">Connect on GitHub</a>
+</div>
 </section>
 
 <footer>
-    <p>© 2026 Gangarapu Lakshmi Kala | Personal Portfolio</p>
-    <p>Designed with passion and learning.</p>
+<p>© 2026 Gangarapu Lakshmi Kala | Personal Portfolio</p>
 </footer>
-
 </body>
 </html>
+
 
